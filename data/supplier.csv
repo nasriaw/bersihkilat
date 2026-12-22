@@ -1,0 +1,5 @@
+id_supplier,nama_supplier,kategori,kontak,email,lead_time_hari,rating
+SUP-001,PT Kimia Bersih Nusantara,Deterjen & Pemutih,081234567801,order@kimiabersih.co.id,2,4.8
+SUP-002,CV Harum Wangi Abadi,Parfum & Pelembut,081234567802,sales@harumwangi.id,3,4.6
+SUP-003,Toko Kemasan Plastik Jaya,Kemasan & Label,081234567803,plastikjaya@gmail.com,1,4.9
+SUP-004,UD Sabun Maju Bersama,Deterjen & Pemutih,081234567804,sabunmaju@yahoo.com,4,4.2

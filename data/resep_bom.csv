@@ -1,0 +1,30 @@
+id_resep,id_layanan,nama_layanan,kategori_layanan,harga_jual,satuan_layanan,id_bahan,jumlah_kebutuhan
+RSP-001,LYN-001,Cuci Kiloan Reguler,Kiloan,7000,kg,BHN-001,30.0
+RSP-002,LYN-001,Cuci Kiloan Reguler,Kiloan,7000,kg,BHN-002,20.0
+RSP-003,LYN-001,Cuci Kiloan Reguler,Kiloan,7000,kg,BHN-003,10.0
+RSP-004,LYN-001,Cuci Kiloan Reguler,Kiloan,7000,kg,BHN-005,0.5
+RSP-005,LYN-002,Cuci + Setrika,Kiloan,8000,kg,BHN-001,30.0
+RSP-006,LYN-002,Cuci + Setrika,Kiloan,8000,kg,BHN-002,25.0
+RSP-007,LYN-002,Cuci + Setrika,Kiloan,8000,kg,BHN-003,15.0
+RSP-008,LYN-002,Cuci + Setrika,Kiloan,8000,kg,BHN-005,0.5
+RSP-009,LYN-003,Cuci Satuan,Satuan,5000,pcs,BHN-001,20.0
+RSP-010,LYN-003,Cuci Satuan,Satuan,5000,pcs,BHN-003,10.0
+RSP-011,LYN-003,Cuci Satuan,Satuan,5000,pcs,BHN-005,1.0
+RSP-012,LYN-004,Setrika Satuan,Satuan,4000,pcs,BHN-003,12.0
+RSP-013,LYN-004,Setrika Satuan,Satuan,4000,pcs,BHN-005,1.0
+RSP-014,LYN-005,Cuci Selimut,Satuan,15000,pcs,BHN-001,80.0
+RSP-015,LYN-005,Cuci Selimut,Satuan,15000,pcs,BHN-002,60.0
+RSP-016,LYN-005,Cuci Selimut,Satuan,15000,pcs,BHN-003,30.0
+RSP-017,LYN-005,Cuci Selimut,Satuan,15000,pcs,BHN-005,1.0
+RSP-018,LYN-006,Cuci Sprei,Satuan,12000,pcs,BHN-001,60.0
+RSP-019,LYN-006,Cuci Sprei,Satuan,12000,pcs,BHN-004,40.0
+RSP-020,LYN-006,Cuci Sprei,Satuan,12000,pcs,BHN-003,20.0
+RSP-021,LYN-006,Cuci Sprei,Satuan,12000,pcs,BHN-005,1.0
+RSP-022,LYN-007,Cuci Jas,Satuan,20000,pcs,BHN-001,50.0
+RSP-023,LYN-007,Cuci Jas,Satuan,20000,pcs,BHN-007,45.0
+RSP-024,LYN-007,Cuci Jas,Satuan,20000,pcs,BHN-006,1.0
+RSP-025,LYN-007,Cuci Jas,Satuan,20000,pcs,BHN-005,1.0
+RSP-026,LYN-008,Express Kilat 3 Jam,Express,14000,kg,BHN-001,40.0
+RSP-027,LYN-008,Express Kilat 3 Jam,Express,14000,kg,BHN-002,30.0
+RSP-028,LYN-008,Express Kilat 3 Jam,Express,14000,kg,BHN-003,20.0
+RSP-029,LYN-008,Express Kilat 3 Jam,Express,14000,kg,BHN-005,1.0

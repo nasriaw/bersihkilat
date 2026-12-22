@@ -1,0 +1,13 @@
+id_transaksi,tanggal,waktu,pelanggan,no_hp,id_layanan,nama_layanan,qty,harga_satuan,diskon_persen,total_bayar,status_cucian,kasir
+TRX-20261209-001,2026-12-09,10:24,Budi Santoso,08123450001,LYN-003,Cuci Satuan,2,5000,0,10000,Selesai,Elisa
+TRX-20261209-002,2026-12-09,10:24,Budi Santoso,08123450001,LYN-002,Cuci + Setrika,1,8000,0,8000,Selesai,Elisa
+TRX-20261210-003,2026-12-10,14:15,Siti Aminah,08123450002,LYN-001,Cuci Kiloan Reguler,5,7000,0,35000,Selesai,Anisa
+TRX-20261210-004,2026-12-10,16:40,Rina Wijaya,08123450003,LYN-007,Cuci Jas,2,20000,5,38000,Selesai,Anistya
+TRX-20261211-005,2026-12-11,09:10,Ahmad Fauzi,08123450004,LYN-008,Express Kilat 3 Jam,4,14000,0,56000,Selesai,Elisa
+TRX-20261211-006,2026-12-11,13:20,Dewi Lestari,08123450005,LYN-005,Cuci Selimut,2,15000,0,30000,Selesai,Anisa
+TRX-20261212-007,2026-12-12,11:05,Hendra Gunawan,08123450006,LYN-002,Cuci + Setrika,8,8000,10,57600,Selesai,Anistya
+TRX-20261213-008,2026-12-13,15:30,Nadia Putri,08123450007,LYN-006,Cuci Sprei,3,12000,0,36000,Selesai,Elisa
+TRX-20261213-009,2026-12-13,17:00,Reza Pratama,08123450008,LYN-007,Cuci Jas,1,20000,0,20000,Siap Diambil,Anisa
+TRX-20261214-010,2026-12-14,08:45,Maya Sari,08123450009,LYN-001,Cuci Kiloan Reguler,6,7000,0,42000,Siap Diambil,Anistya
+TRX-20261214-011,2026-12-14,12:50,Dimas Anggara,08123450010,LYN-004,Setrika Satuan,5,4000,0,20000,Disetrika,Elisa
+TRX-20261215-012,2026-12-15,09:30,Farah Quinn,08123450011,LYN-008,Express Kilat 3 Jam,3,14000,0,42000,Dicuci,Elisa

@@ -1,0 +1,8 @@
+id_bahan,nama_bahan,kategori,satuan,harga_per_satuan,id_supplier,stok_minimum,sensitif_kadaluarsa
+BHN-001,Deterjen Cair Konsentrat,Deterjen,ml,25,SUP-001,5000,False
+BHN-002,Pelembut Pakaian (Softener),Pelembut,ml,20,SUP-002,4000,True
+BHN-003,Parfum Laundry Sakura,Parfum,ml,65,SUP-002,2000,True
+BHN-004,Pemutih Oksigen (Oxy Bleach),Pemutih,ml,35,SUP-001,1500,True
+BHN-005,Plastik Packing PP Tebal,Kemasan,pcs,500,SUP-003,200,False
+BHN-006,Hanger Kawat & Tag Label,Kemasan,pcs,800,SUP-003,150,False
+BHN-007,Parfum Premium Oud (Slow Moving),Parfum,ml,120,SUP-002,500,True
